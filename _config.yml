@@ -272,6 +272,10 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  - scope:
+      path: "cv.pdf"
+    values:
+      sitemap: false
 
 sass:
   style: compressed
